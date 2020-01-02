@@ -1,0 +1,2 @@
+# [gui_graph](https://github.com/shirabs/Ex_2/blob/b68682f3867d1e2716c2bc2ffc7cd840b69f4b3d/src/gui/gui_graph.java#L21)
+**This class is preforming a picture of the graph. This class have the Fields of Dgraph, Graph_Algo and Linked List of Points.**
