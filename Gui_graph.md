@@ -3,6 +3,6 @@
 
 ***
 ## Example:
-__________Not connected!______________________Is connect!______________________Shortest path__________
+_____Not connected!_______________Is connect!______________________Shortest path__________
 ![WhatsApp Image 2020-01-05 at 13 31 52](https://user-images.githubusercontent.com/57942253/71808623-ef764080-3076-11ea-8612-9e889fd8891a.jpg)
 
